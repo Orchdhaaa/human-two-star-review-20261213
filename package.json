@@ -1,0 +1,1 @@
+{"description":"One-line product review of being human, written to /output/entry.txt.","license":"MIT","name":"human-two-star-review-20261213","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
